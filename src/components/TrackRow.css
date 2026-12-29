@@ -1,0 +1,123 @@
+.track-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 2fr) minmax(0, 1.2fr) 64px;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  text-align: left;
+  border: 1px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.track-row:hover {
+  background-color: var(--surface-hover);
+}
+
+.track-row--selected {
+  background-color: var(--accent-soft);
+  border-color: rgba(30, 215, 96, 0.28);
+}
+
+.track-row--selected:hover {
+  background-color: var(--accent-soft);
+}
+
+.track-row__index {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.track-row__hover-icon {
+  display: none;
+  color: var(--text-primary);
+}
+
+.track-row:hover .track-row__num {
+  display: none;
+}
+
+.track-row:hover .track-row__hover-icon {
+  display: block;
+}
+
+.track-row__active-icon {
+  color: var(--accent-primary);
+}
+
+.track-row__main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.track-row__artwork {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-xs);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.track-row__info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.track-row__title {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track-row--selected .track-row__title {
+  color: var(--accent-primary);
+}
+
+.track-row__artist {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track-row__album {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track-row__duration {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .track-row {
+    grid-template-columns: 28px minmax(0, 1fr) 52px;
+    gap: var(--space-2);
+    padding: var(--space-2);
+  }
+
+  .track-row__album {
+    display: none;
+  }
+}

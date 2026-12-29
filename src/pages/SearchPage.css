@@ -1,0 +1,103 @@
+.search-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.search-page__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.search-page__title {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.search-page__subtitle {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+}
+
+.search-page__clear-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  background-color: var(--surface-secondary);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  transition: background-color var(--transition-fast);
+}
+
+.search-page__clear-btn:hover {
+  background-color: var(--surface-hover);
+}
+
+.search-page__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding: var(--space-12) var(--space-6);
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-secondary);
+  border: 1px dashed var(--border-default);
+}
+
+.search-page__empty-icon {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-elevated);
+  color: var(--text-muted);
+}
+
+.search-page__empty-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.search-page__empty-text {
+  max-width: 44ch;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.search-page__empty-btn {
+  margin-top: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-full);
+  background-color: var(--accent-primary);
+  color: var(--text-inverse);
+  font-size: var(--text-sm);
+  font-weight: var(--font-bold);
+  transition: background-color var(--transition-fast);
+}
+
+.search-page__empty-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+@media (max-width: 768px) {
+  .search-page {
+    gap: var(--space-6);
+  }
+
+  .search-page__title {
+    font-size: var(--text-2xl);
+  }
+}
